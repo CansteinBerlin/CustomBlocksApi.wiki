@@ -14,7 +14,7 @@ public class ExampleBlock extends CustomBlock {
 
 ## Registering your Block
 Blocks should be registered in the onEnable method of the main class of your plugin. If you register them at any other time, it may cause errors. 
-You can register blocks by using the `register` method of the `CustomBlocksApi` class. You should also ensure that only one instance of the block is created and stored at any given time. When registering, you must also specify a `NamespacedKey`. This key is used to identify the block and should be unique for each block. When creating the block instance you now have to provide the `BlockSettings` that define the block. For a more in depth look on the properties you can set have a look at the [BlockSettings] page. 
+You can register blocks by using the `register` method of the `CustomBlocksApi` class. You should also ensure that only one instance of the block is created and stored at any given time. When registering, you must also specify a `NamespacedKey`. This key is used to identify the block and should be unique for each block. When creating the block instance you now have to provide the `BlockSettings` that define the block. For a more in depth look on the properties you can set have a look at the [BlockSettings](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/BlockSettings) page. 
 ```java
 public final class CustomBlocksExample extends JavaPlugin {
 
