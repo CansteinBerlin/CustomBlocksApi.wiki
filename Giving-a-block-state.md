@@ -65,3 +65,35 @@ public class ExampleBlock extends CustomBlock {
 }
 ```
 
+## Adding models for your blockstates
+You can also change the texture and model of your block depending on the state. This is done with a `CMDLookupTable` (CustomModelDataLookupTable). This lookup table can be as complex as you want it to be. You do not have to use all registered states in the table. To create the lookuptable, override the `createCMDLookupTable(CMDLookupTableBuilder)` method in your block class. 
+```java
+public class ExampleBlock extends CustomBlock {
+    [...]
+    @Override
+    public CMDLookupTable createCMDLookupTable(CMDLookupTableBuilder tableBuilder) {
+        tableBuilder.with(CHARGED, false).hasCustomModelData(1).addElement();
+        tableBuilder.with(CHARGED, true).hasCustomModelData(2).addElement();
+        return tableBuilder.build();
+    }
+}
+```
+You can also use this method to rotate the model of your block. This is especially useful if you use the same block model but want to rotate the block in a specific direction. This can be done with the `hasRotation(Axis, Integer)` method. Note that these methods can be concatenated to allow model rotations around multiple axes. 
+```java
+public class ExampleBlock extends CustomBlock {
+    [...]
+    @Override
+    public CMDLookupTable createCMDLookupTable(CMDLookupTableBuilder tableBuilder) {
+        tableBuilder.with(FACING, BlockFace.SOUTH).with(CHARGED, false).hasCustomModelData(1).addElement();
+        tableBuilder.with(FACING, BlockFace.WEST).with(CHARGED, false).hasCustomModelData(1).hasRotation(Axis.Y, 90).addElement();
+        tableBuilder.with(FACING, BlockFace.NORTH).with(CHARGED, false).hasCustomModelData(1).hasRotation(Axis.Y, 180).addElement();
+        tableBuilder.with(FACING, BlockFace.EAST).with(CHARGED, false).hasCustomModelData(1).hasRotation(Axis.Y, 270).addElement();
+        tableBuilder.with(FACING, BlockFace.SOUTH).with(CHARGED, true).hasCustomModelData(2).addElement();
+        tableBuilder.with(FACING, BlockFace.WEST).with(CHARGED, true).hasCustomModelData(2).hasRotation(Axis.Y, 90).addElement();
+        tableBuilder.with(FACING, BlockFace.NORTH).with(CHARGED, true).hasCustomModelData(2).hasRotation(Axis.Y, 180).addElement();
+        tableBuilder.with(FACING, BlockFace.EAST).with(CHARGED, true).hasCustomModelData(2).hasRotation(Axis.Y, 270).addElement();
+        return tableBuilder.build();
+    }
+}
+```
+When updating the CustomBlockState with the `update` method, the lookuptable matches the block's properties with its contents. If your block has, say, two boolean properties and an int property with possible values from 0 to 5, and your lookuptable is set up to match only the int property, both boolean properties are ignored. If no valid match is found, the custom model data defined in the constructor is used.
