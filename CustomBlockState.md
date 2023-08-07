@@ -3,7 +3,7 @@ Minecraft uses BlockStates to store its blocks. The same concept is used here. B
 ## Obtaining a CustomBlockState
 There are multiple ways to obtain a blockstate. Those are:
  * `CustomBlocksApi#getStateFromWorld(Location)`: _Returns a CustomBlockState from a location or null if the block at that location is not a CustomBlock_
- * `CustomBlocksApi+getStateFromEntity(Entity)`: _Returns a CustomBlockState from an Interaction/ItemDisplay entity if the entity is part of a CustomBlock_
+ * `CustomBlocksApi#getStateFromEntity(Entity)`: _Returns a CustomBlockState from an Interaction/ItemDisplay entity if the entity is part of a CustomBlock_
 
 You should never ever create a CustomBlockState using it's Constructor as this will lead to some serious errors
 
