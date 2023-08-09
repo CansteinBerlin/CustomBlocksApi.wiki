@@ -38,4 +38,4 @@ public final class CustomBlocksExample extends JavaPlugin {
 ```
 
 ## Visuals
-Every block needs some visuals. To add visuals to your block create a resource pack and add a custom model that overrides the Stick model with CustomModelData 1. For a more in depth tutorial go to the [Creating the resourcepack] page
+Every block needs some visuals. To add visuals to your block create a resource pack and add a custom model that overrides the Stick model with CustomModelData 1. For a more in depth tutorial go to the [Creating the resourcepack](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/Creating-the-Resourcepack) page
