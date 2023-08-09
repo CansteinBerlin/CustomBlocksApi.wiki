@@ -5,3 +5,5 @@
 * [Adding functionality to the block](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/Adding-functionality-to-the-block)
 * [Adding block properties](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/Giving-a-block-state)
   * [Custom Block States](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/CustomBlockState)
+* [Ticked Blocks](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/Ticked-Blocks)
+* [Animated Blocks](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/Simple-Animated-Blocks)
