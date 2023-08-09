@@ -1,0 +1,7 @@
+* [Getting Started](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/Getting-Started)
+* [Creating your first custom block](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/Creating-your-first-custom-block)
+  * [BlockSettings](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/BlockSettings)
+  * [Creating the texture pack](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/Creating-the-Resourcepack)
+* [Adding functionality to the block](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/Adding-functionality-to-the-block)
+  * [Adding block properties](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/Giving-a-block-state)
+  * [Custom Block States](https://github.com/CansteinBerlin/CustomBlocksApi/wiki/CustomBlockState)
