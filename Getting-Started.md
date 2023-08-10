@@ -1,6 +1,11 @@
 ## Installation (Project)
 To use the functions of the plugin in your own code, add the plugin as described in the README.md file of this repository.
-Since the API itself must work with the Bukkit methods, it should not be mapped into your own project!
+Since the API itself must work with the Bukkit methods, it should not be mapped into your own project!\
+It is important that you set the Api as a dependency in your plugin.yml using 
+```yml
+depend:
+  - CustomBlocksApi
+```
 
 ## Installation (Server)
 On your server, install your plugin that depends on the api as well as the api itself in the plugins folder of your server.
